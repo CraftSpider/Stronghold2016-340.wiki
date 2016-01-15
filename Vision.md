@@ -3,8 +3,8 @@ Vision testing has begun. Looking at using GRIP
 [todo: insert image of vision workflow in GRIP]
 
 untested code for getting lines:
-
-    package org.usfirst.frc.team340.robot.subsystems;
+````
+package org.usfirst.frc.team340.robot.subsystems;
 
 import java.util.ArrayList;
 
@@ -61,3 +61,4 @@ public class VisionNetwork extends Subsystem {
     	return ultimate;
     }
 }
+````
