@@ -17,8 +17,8 @@ Host: github.com
 Repository path: /CraftSpider/Stronghold2016-340.git
 Protocol: https
 
-User: your github username
-Password: your github password
+User: your github username\n
+Password: your github password\n
 DO NOT CHECK THE STORE IN SECURE STORE BOX
 
 4) After you click next make sure that master is selected from the list of branches then click next.
