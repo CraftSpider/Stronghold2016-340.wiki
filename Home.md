@@ -7,6 +7,8 @@ Just a few things to note when you make your commits please use this format for 
 
 Here are some links that you can follow to get a better understanding:
 
+https://wpilib.screenstepslive.com/s/4485/m/13809/l/145309-java-conventions-for-objects-methods-and-variables
+
 This is the main wpi screensteps page we're using Java so be sure to read up on that instead of any C++ or Labview pages:
 https://wpilib.screenstepslive.com/s/4485/m/13809
 
