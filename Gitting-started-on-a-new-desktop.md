@@ -12,10 +12,10 @@ To do so go to Window -> Open Perspective -> Other -> then Select Git
 To do so go to the Git Repository view and click on the second small icon from left to right at the top of the section. When you hover over it the tooltip is "Clone a Git Repository ..."
 
 3) Enter the following information into the URI text box. If the host, repository path, and protocol does not fill in use the below settings<br/>
-URI: https://github.com/CraftSpider/Stronghold2016-340.git
-Host: github.com
-Repository path: /CraftSpider/Stronghold2016-340.git
-Protocol: https
+URI: https://github.com/CraftSpider/Stronghold2016-340.git<br/>
+Host: github.com<br/>
+Repository path: /CraftSpider/Stronghold2016-340.git<br/>
+Protocol: https<br/>
 
 User: your github username<br/>
 Password: your github password<br/>
