@@ -36,6 +36,6 @@ When you make changes to the code on your local machine you it will only exist o
 
 3) After you click ok, type in a message describing what you did. This message will exist on the internet forever so complete words, no foul language, or derogatory comments. Then click commit.
 
-4) Then you need to check that no one else made changes since you last committed. You need to pull from the master branch to make sure no other changes were made. Right click on the project and go to Team -> Pull. If there are conflicts resolve them and commit them by going back to step 4.
+4) Then you need to check that no one else made changes since you last committed. You need to pull from the master branch to make sure no other changes were made. Right click on the project and go to Team -> Pull. If there are conflicts resolve them and commit them by going back to step 2.
 
 5) After you pulled the latest changes from github you need to push your changes to github. To do this you need to right click the project then go to Team -> Push to Upstream. Type in your github account info if prompted. Navigate to this address to verify that your commit has made it to github.
