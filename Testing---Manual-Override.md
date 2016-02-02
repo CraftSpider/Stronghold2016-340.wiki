@@ -1,0 +1,26 @@
+The robot manual overrides are the simplest commands, consisting almost exclusively of a single method, running while the button is active and stopping immediately once it is released. Testing will be done by subsystem, cycling through the commands for each one.
+
+### 1) Drive
+- DriveWithJoysticks should already run automatically
+- Map MOClutchOn to button A1
+- Map MOCltuchOff to button B1
+
+**1.A** - Check whether the clutch activates and deactivates correctly.  
+**1.B** - If clutch works correctly and is deactivated, check whether the joystick acts as expected.
+
+### 2) Harvester
+- Map MOBallControlIn to button A1
+- Map MOBallControlOut to button B1
+- Map MODriveShooterIn to button X1
+- Map MODriveShooterOut to button Y1
+- Map MOTiltUp to LB1
+- Map MOTiltDown to RB1
+- Map MOStopShooter to Start1
+- Map MOBallControlOff Back1
+
+**2.A** - Drive the Ball Control forwards and backwards, make sure to check whether it makes any odd noises or obviously spins at different speeds.  
+**2.B** - Drive the Shooter forwards and backwards, same rules as above.  
+**2.C** - Move the Tilt up and down, make sure that it stops promptly and doesn't drift in addition to the above rules.
+
+### 3) Climber
+- Map MO
