@@ -5,8 +5,8 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 - Map MOClutchOn to button A1
 - Map MOCltuchOff to button B1
 
-**1.A** - Press Button A1 See that the clutch is not connected to the winch
-**1.B** - Press Button B1 See that the clutch connects to the winch
+**1.A** - Press Button A1 See that the clutch is not connected to the winch  
+**1.B** - Press Button B1 See that the clutch connects to the winch  
 **1.C** - If clutch works correctly and is deactivated, check whether the joystick acts as expected.
 
 ### 2) Harvester
