@@ -46,9 +46,9 @@ The robot climber subsystem runs the mechanism for climbing the tower, commands 
 - Plug in the drive motors
 - Turn on the robot
 
-**2.A** - Undo the safety strap that holds down the arm and QUICKLY walk away.  
-**2.B** - Place the robot a bit away from the tower so it is in position to climb.   
-**2.C** - Press B1 which will release the latch, raising the arm. Make sure it is in position.  
-**2.D** - The driver will use the joysticks to drive the robot backwards so the arm is directly above the bar.  
-**2.E** - Press A1 which engages the clutch, starting the drive motors.  
-**2.F** - The robot should now pull itself up onto the wall.  
+**3.A** - Undo the safety strap that holds down the arm and QUICKLY walk away.  
+**3.B** - Place the robot a bit away from the tower so it is in position to climb.   
+**3.C** - Press B1 which will release the latch, raising the arm. Make sure it is in position.  
+**3.D** - The driver will use the joysticks to drive the robot backwards so the arm is directly above the bar.  
+**3.E** - Press A1 which engages the clutch, starting the drive motors.  
+**3.F** - The robot should now pull itself up onto the wall.  
