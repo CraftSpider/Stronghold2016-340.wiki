@@ -25,4 +25,16 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 **2.C** - Move the Tilt up and down, make sure that it stops promptly and doesn't drift in addition to the above rules.
 
 ### 3) Climber
-- Map MO
+- Map MOClutchOn to A1
+- Map MOClutchOff to B1
+- Map MOLatchClose to X1
+- Map MOLatchRelease to Y1
+
+**3.A** Check that the clutch is currently disengaged.
+**3.B** Make sure climb arms are in extended position.
+**3.C** Verify current latch is currently open. If not, press Y1 and open latch.
+**3.D** Press X1, then check that latch is closed.
+**3.E** Press Y1, then check that latch is open.
+**3.F** Press A1 and verify that clutch disengages.
+**3.G** Press B1 and verify that clutch engages.
+**3.H** Disengage the clutch.
