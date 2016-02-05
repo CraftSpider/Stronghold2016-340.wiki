@@ -4,6 +4,7 @@ The robot climber subsystem runs the mechanism for climbing the tower, commands 
 - Map climb command to button A1
 - Put the robot up on blocks
 - Unplug drive motors
+- Turn on the robot
 
 **1.A** - Make sure clutch is disengaged and the latch is not engaged.  
 **1.B** - Press the button A1.  
@@ -26,11 +27,17 @@ The robot climber subsystem runs the mechanism for climbing the tower, commands 
 
 ### 2) Latch
 - Map releaseLatch command to button B1
-- Put the robot up on the blocks
+- Put the robot up on blocks
 - Unplug drive motors
+- Turn on the robot
 
-**2.A** - 
-**2.B** - 
-**2.C** - 
-**2.D** - 
-**2.E** - 
+**2.A** - Make sure the arm is not in the latch.  
+**2.B** - Check if the latch is closed and then manually try to open the latch. There should be resistance.  
+**2.C** - Now press button B1 and see if the latch opens completely.  
+**2.D** - BE CAREFUL! THERE ARE PARTS THAT CAN WHIP AROUND AND CAUSE SERIOUS HARM TO SOMEONE! USE CAUTION!  
+**2.E** - Push down the arm back into it's starting position, place the safety strap onto the arm to hold it down, and then reengage the latch.  
+**2.F** - Make sure that the latch actually holds and the safety strap doesn't fail.  
+**2.G** - Now press button B1 and see if the latch opens up completely, allowing the arm to release and rise as much as the strap allows it.  
+**2.H** - Let go of the button and push back down the arm into place. Reengage the latch.  
+
+### 3)
