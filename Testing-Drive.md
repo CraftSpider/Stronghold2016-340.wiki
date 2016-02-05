@@ -55,4 +55,6 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 **5.C** - Unplug the motor, this should disable the drive base.  
 **5.D** - Press the button, the right should turn red and the left should also turn red. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
 **5.E** - Plug in the motors.  
-**5.F** - When turning right pressing the button, ensure the right side is moving faster than the left to turn.  
+**5.F** - When turning right pressing the button, ensure the right side is moving faster than the left to turn. 
+
+javascript:var el=document.createElement('style');el.media='print';el.innerHTML='#header,.pagehead.repohead,.gist-description.container,.file-box .meta,#comments,.js-comment-form,#footer{display:none;}.file-box{border:0!important;}';document.getElementsByTagName('head')[0].appendChild(el);alert('Please consider the environment before printing :)'); 
