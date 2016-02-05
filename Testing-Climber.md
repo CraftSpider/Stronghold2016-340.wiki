@@ -40,4 +40,15 @@ The robot climber subsystem runs the mechanism for climbing the tower, commands 
 **2.G** - Now press button B1 and see if the latch opens up completely, allowing the arm to release and rise as much as the strap allows it.  
 **2.H** - Let go of the button and push back down the arm into place. Reengage the latch.  
 
-### 3)
+### 3) Putting it All Together
+- Map climb command to button A1
+- Map releaseLatch command to button B1
+- Plug in the drive motors
+- Turn on the robot
+
+**2.A**
+**2.A**
+**2.A**
+**2.A**
+**2.A**
+**2.A**
