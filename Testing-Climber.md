@@ -21,8 +21,8 @@ The robot climber subsystem runs the mechanism for climbing the tower, commands 
 **1.N** - Tap the bottom switch and the speed control colors should return to orange, nothing should be moving.  
 **1.O** - Turn the robot off and plug in the drive motors. Repeat steps 1.L, 1.M, and 1.N.  
 **1.P** - Turn the robot off, unwind the winch, and set the robot up against the tower to climb.  
-**1.Q** - Turn the robot on and pulse the button A1. Watch to see if it works.
-**1.R** - Let go of A1 and disable the robot. Make sure that it stays up.
+**1.Q** - Turn the robot on and pulse the button A1. Watch to see if it works.  
+**1.R** - Let go of A1 and disable the robot. Make sure that it stays up.  
 
 ### 2) Latch
 - Map releaseLatch command to button B1
