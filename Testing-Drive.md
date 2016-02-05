@@ -25,6 +25,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 **2.D** - Press button, the right turns red and the left turns green. Lights should be on for 2 seconds and once on rest, both of the lights should turn orange.  
 **2.E** - Plug in the motors.  
 **2.F** - When driving forward when the button is pressed, ensure the wheels spin in the forward direction.  
+
 ### 3) Auto-Drive Backward.  
 - Map AutoDriveBackward to Button2.  
 **3.A** - Put robot on blocks so the wheels don't touch the ground.  
@@ -33,6 +34,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 **3.D** - Press the button, the right should green and the left should turn red. The lights should be on for 2 seconds and once. Then, both of the lights should turn orange.  
 **3.E** - Plug in the motors.  
 **3.F** - When driving forward when the button is pressed, ensure the wheels spin in the backward direction.  
+
 ### 4) Auto-Drive Turn Left  
 - Map AutoDriveTurnLeft to Button3.  
 **4.A** - Put robot on blocks so the wheels don't touch the ground.  
@@ -41,6 +43,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 **4.D** - Press the button, the right should turn green and the left should also turn green. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
 **4.E** - Plug in the motors.  
 **4.F** - When turning left pressing the button, ensure the left side is moving faster than the right to turn.  
+
 ### 5) Auto-Drive Turn Right  
 - Map AutoDriveTurnRight to Button4.  
 **5.A** - Put robot on blocks so the wheels don't touch the ground.  
