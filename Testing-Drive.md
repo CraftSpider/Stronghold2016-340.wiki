@@ -19,6 +19,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 
 ### 2) Auto-Drive Forward.  
 - Map AutoDriveForward to Button1.  
+
 **2.A** - Put robot on blocks so the wheels don't touch the ground.  
 **2.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
 **2.C** - Unplug motor, this should disable the drive base.  
@@ -28,6 +29,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 
 ### 3) Auto-Drive Backward.  
 - Map AutoDriveBackward to Button2.  
+
 **3.A** - Put robot on blocks so the wheels don't touch the ground.  
 **3.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
 **3.C** - Unplug motor, this should disable the drive base.  
@@ -37,6 +39,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 
 ### 4) Auto-Drive Turn Left  
 - Map AutoDriveTurnLeft to Button3.  
+
 **4.A** - Put robot on blocks so the wheels don't touch the ground.  
 **4.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
 **4.C** - Unplug the motor, this should disable the drive base.  
@@ -46,6 +49,7 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 
 ### 5) Auto-Drive Turn Right  
 - Map AutoDriveTurnRight to Button4.  
+
 **5.A** - Put robot on blocks so the wheels don't touch the ground.  
 **5.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
 **5.C** - Unplug the motor, this should disable the drive base.  
