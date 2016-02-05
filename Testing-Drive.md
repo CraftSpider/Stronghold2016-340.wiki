@@ -5,9 +5,9 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 
 **1.A** - Put robot on blocks so the wheels don't touch the ground.  
 **1.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
-**1.C** - Unplug motors, this should disable the drive base. 
-**1.D** - When driving forward using the joystick, the right turns one colour and the left turns the opposite. 
-**1.E** - When driving backward using the joystick, the right turns one colour and the left turns the opposite. 
+**1.C** - Unplug motors, this should disable the drive base.  
+**1.D** - When driving forward using the joystick, the right turns one colour and the left turns the opposite.  
+**1.E** - When driving backward using the joystick, the right turns one colour and the left turns the opposite.  
 **1.F** - When turning left using the joystick, the right and left should be the same colour.  
 **1.G** - When turning right using the joystick, they should be the opposite of 1.F.  
 **1.H** - Remove finger from the joystick, returning it to the neutral position, the drive base should stop motion and both lights should turn orange.  
