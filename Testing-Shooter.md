@@ -46,7 +46,38 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **3.C** - Plug in shooter motors 1 and 2.  
 **3.D** - Repeat steps 1.C through 1.F with both motors connected.  
 **3.E** - Press button Y1 to see if the motors turn on for 1 second and then stops.  
-### 4) Position Shooter Arms
+### 4) Right Shooter Arm
+
+- Map DriveShooterIn to button A1
+- Map DriveShooterOut to button B1
+- Map DriveShooterStop to button X1
+- Map DischargeBall to button Y1
+- Map PositionArmUp to button C1
+- Map PositonArmDown to button D1  
+- Have mechanical disconnect the motor not being tested including the gear attached  
+**4.A** - Briefly press and release button C1 to see if the right arm motor is turning in the correct direction and the motor stops when the button is released.  
+**4.B** - Press and hold button C1 to see if the right arm motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
+**4.C** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction and the motors stop when the button is released.  
+**4.D** - Press and hold button D1 to see if the motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).    
+**4.E** - Press the bottom limit sensor, then press button D1, nothing should move.  
+**4.F** - Press D1 then press the bottom limit sensor, the motor should stop.  
+
+### 5) Left Shooter Arm
+
+- Map DriveShooterIn to button A1
+- Map DriveShooterOut to button B1
+- Map DriveShooterStop to button X1
+- Map DischargeBall to button Y1
+- Map PositionArmUp to button C1
+- Map PositonArmDown to button D1  
+- Have mechanical disconnect the motor not being tested including the gear attached  
+**5.A** - Briefly press and release button C1 to see if the left arm motor is turning in the correct direction and the motor stops when the button is released.  
+**5.B** - Press and hold button C1 to see if the right arm motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
+**5.C** - Briefly press and release button D1 to see if the arm motor is turning in the downward directionand the motors stop when the button is released.  
+**5.D** - Press and hold button D1 to see if the arm motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).  
+**5.E** - Press the bottom limit sensor, then press button D1, nothing should move.  
+**5.F** - Press D1 then press the bottom limit sensor, the motor should stop.  
+### 6) Position Shooter Arms
 
 - Map DriveShooterIn to button A1  
 - Map DriveShooterOut to button B1  
@@ -55,44 +86,15 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 - Map PositionArmUp to button C1  
 - Map PositonArmDown to button D1   
 - Have mechanical disconnect the motor not being tested including the gear attached  
-**4.A** - Disconnect the motors.  
-**4.C** - Connect the right motor.  
-**4.B** - Briefly press and release button C1 to see if the right motor is turning in the correct direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
-**4.D** - Press and hold button C1 to see if the right motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
-**4.E** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
-**4.F** - Press and hold button D1 to see if the motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).    
-**4.G** - Press the bottom limit sensor, then press button D1, nothing should move.  
-**4.H** - Press D1 then press the bottom limit sensor, the arm should stop.  
-**4.I** - Disconnect the right motor.  
-**4.J** - Connect the left motor and repeat steps 4.B- 4.H.  
-**4.K** - Press D1 then press the bottom limit sensor, the arm should stop.  
-**4.I** - Reconnect the right motor and repeat steps 4.B - 4.H.  
-### 5) Right Shooter Arm
-
-- Map DriveShooterIn to button A1
-- Map DriveShooterOut to button B1
-- Map DriveShooterStop to button X1
-- Map DischargeBall to button Y1
-- Map PositionArmUp to button C1
-- Map PositonArmDown to button D1  
-**5.A** - Briefly press and release button C1 to see if the right arm motor is turning in the correct direction and the motor stops when the button is released.  
-**5.B** - Press and hold button C1 to see if the right arm motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
-**5.C** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction and the motors stop when the button is released.  
-**5.D** - Press and hold button D1 to see if the motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).    
-**5.E** - Press the bottom limit sensor, then press button D1, nothing should move.  
-**5.F** - Press D1 then press the bottom limit sensor, the motor should stop.  
-
-### 6) Left Shooter Arm
-
-- Map DriveShooterIn to button A1
-- Map DriveShooterOut to button B1
-- Map DriveShooterStop to button X1
-- Map DischargeBall to button Y1
-- Map PositionArmUp to button C1
-- Map PositonArmDown to button D1  
-**6.A** - Briefly press and release button C1 to see if the left arm motor is turning in the correct direction and the motor stops when the button is released.  
-**6.B** - Press and hold button C1 to see if the right arm motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
-**6.C** - Briefly press and release button D1 to see if the arm motor is turning in the downward directionand the motors stop when the button is released.  
-**6.D** - Press and hold button D1 to see if the arm motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).  
-**6.E** - Press the bottom limit sensor, then press button D1, nothing should move.  
-**6.F** - Press D1 then press the bottom limit sensor, the motor should stop.  
+**6.A** - Disconnect the motors.  
+**6.C** - Connect the right motor.  
+**6.B** - Briefly press and release button C1 to see if the right motor is turning in the correct direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
+**6.D** - Press and hold button C1 to see if the right motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
+**6.E** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
+**6.F** - Press and hold button D1 to see if the motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).    
+**6.G** - Press the bottom limit sensor, then press button D1, nothing should move.  
+**6.H** - Press D1 then press the bottom limit sensor, the arm should stop.  
+**6.I** - Disconnect the right motor.  
+**6.J** - Connect the left motor and repeat steps 4.B- 4.H.  
+**6.K** - Press D1 then press the bottom limit sensor, the arm should stop.  
+**6.I** - Reconnect the right motor and repeat steps 4.B - 4.H.  
