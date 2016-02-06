@@ -18,8 +18,7 @@
     `Logger logger = Robot.getLogger(Climber.class);`       
 2. Use logger by calling the logger.info(<String msg>) or logger.fine(<String msg>) methods.  
     * Example Initializing log statement in the initialize method of a Command:  
-    `logger.info("[Initializing: <ClassName>]");`   
-    `logger.info("[Initializing: Climber]");`   
+    `logger.info("[Initializing]");`    
     * Example Initializing log statement in the method of the Climber Subsystem. Posts what it is doing and some info on the status of the Subsystem:   
     `logger.fine(<Message and infor about subsystem>);`   
     `logger.fine("Latch Released: " + "ArmLatch=" + armLatch.get());");`    
