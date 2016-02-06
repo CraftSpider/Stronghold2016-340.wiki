@@ -74,7 +74,7 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 - Map DriveShooterStop to button X1
 - Map DischargeBall to button Y1
 - Map PositionArmUp to button C1
-- Map PositonArmDown to button D1
+- Map PositonArmDown to button D1  
 **5.A** - Briefly press and release button C1 to see if the right arm motor is turning in the correct direction and the motor stops when the button is released.  
 **5.B** - Press and hold button C1 to see if the right arm motor reaches the proper speed then release button C1 to stop (how do we verify the proper speed?).  
 **5.C** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction and the motors stop when the button is released.  
