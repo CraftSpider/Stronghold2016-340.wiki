@@ -3,7 +3,7 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 ### 1) Discharge Ball
 - Map DriveShooterIn to button A1
 - Map DriveShooterOut to button B1
-- Map DriveShooterStop to button X1
+- Map DriveShooterStop to release button A1, B1
 - Map DischargeBall to button Y1
 
 **1.A** - Unplug the two shooter motors.  
