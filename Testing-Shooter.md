@@ -23,7 +23,7 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 - Map A1 to Harvest Rollers-out
 - Map second joystick to Drive
 - A second x-box controller will be required
-- Put the robot up on blocks
+- Put the robot up on blocks  
 **2.A** - Press B1 the rollers should rotate in (take note of the LED color on the motor controller).  
 **2.B** - Release B1 the rollers should stop (take note of the LED color on the motor controller).  
 **2.C** - Push B1 while moving second joystick forwards, ensure that the gears/roller is rotating in (take note of the LED color on the motor controller), while also driving in the correct orientation.  
