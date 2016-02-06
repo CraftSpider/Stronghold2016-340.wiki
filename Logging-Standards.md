@@ -17,5 +17,5 @@
 Example Initializing log statement in the initialize method of a Command:  
 `logger.info("[Initializing: <ClassName>]");`   
 3. Use appropriate log level:
-* Use logger.fine for all subsystem classes.
-* Use logger.info for all command classes. 
+** Use logger.fine for all subsystem classes.
+** Use logger.info for all command classes. 
