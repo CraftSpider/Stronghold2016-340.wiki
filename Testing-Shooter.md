@@ -25,20 +25,20 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 - A second x-box controller will be required
 - Put the robot up on blocks
 **2.A** - Press B1 the rollers should rotate in (take note of the LED color on the motor controller).  
-**2.B** - Release B1 the rollers should stop (take note of the LED color on the motor controller).     
+**2.B** - Release B1 the rollers should stop (take note of the LED color on the motor controller).  
 **2.C** - Push B1 while moving second joystick forwards, ensure that the gears/roller is rotating in (take note of the LED color on the motor controller), while also driving in the correct orientation.  
 **2.D** - Release B1 while continuing to hold the joystick, the rollers should stop (take note of the LED color on the motor controller) , the drive base wheel should continue unaffected.  
-**2.E** - Release the joystick allowing it to return to a neutral position, the drive wheels should stop.
+**2.E** - Release the joystick allowing it to return to a neutral position, the drive wheels should stop.  
 **2.F** - Press A1 the rollers should rotate out (take note of the LED color on the motor controller).  
-**2.G** - Release A1 the rollers should stop (take note of the LED color on the motor controller).   
+**2.G** - Release A1 the rollers should stop (take note of the LED color on the motor controller).  
 **2.H** - Push A1 while moving second joystick forwards, ensure that the gears/roller is rotating out (take note of the LED color on the motor controller) while also driving in the correct orientation.  
-**2.I** - Release the joystick,the drive wheels should stop, the intake roller should continue (take note of the LED color on the motor controller) .  
+**2.I** - Release the joystick,the drive wheels should stop, the intake roller should continue (take note of the LED color on the motor controller).  
 **2.J** - Release A1, the rollers should stop (take note of the LED color on the motor controller).    
 **2.K** - to do later: investigate auto-stop.  
 ### 3) Shoot Ball
 - Map ShooterCommand to button A1  
-- Map Stop-Shooter to the release of A1
-- Put the robot up on blocks 
+- Map Stop-Shooter to the release of A1  
+- Put the robot up on blocks  
 - Prerequisite: Test 1 completed  
 **3.A** - Unplug the two shooter motors and the harvester motor.  
 **3.B** - Press button A1 and ensure that the gears and rollers are rotating out (take note of the LED color on the motor controller).  
