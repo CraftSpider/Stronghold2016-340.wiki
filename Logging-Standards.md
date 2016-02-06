@@ -24,5 +24,5 @@
     `logger.fine(<Message and infor about subsystem>);`   
     `logger.fine("Latch Released: " + "ArmLatch=" + armLatch.get());");`    
 3. Use appropriate log level:  
-    * Use logger.fine for all subsystem classes.  
-    * Use logger.info for all command classes.   
+    * Use logger.fine for all Subsystem classes.  
+    * Use logger.info for all Command classes.   
