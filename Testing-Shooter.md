@@ -120,9 +120,9 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **7.J** - Press down limit switch on the plugged in side and press button, arm should not move, lights should stop on the side you have plugged in, release button then limits   
 **7.K** - Press button and arm should move, release    
 **7.L** - Plug in the other side and attach gear, unplug the other side    
-**7.M** - Repeat F-K for this new side
-**7.N** - Plug in both sides and attach all gears
-**7.O** - Tap button and both arms should move then stop
-**7.P** - Hold button and both arms should move
-**7.Q** - Press and hold one arm so it slowly moves, other should slow down    
-**7.R** - Slowly lower arm into the limit switches, it should stop moving    
+**7.M** - Repeat F-K for this new side    
+**7.N** - Plug in both sides and attach all gears    
+**7.O** - Tap button and both arms should move then stop    
+**7.P** - Hold button and both arms should move    
+**7.Q** - Press and hold one arm so it slowly moves, other should slow down     
+**7.R** - Slowly lower arm into the limit switches, it should stop moving      
