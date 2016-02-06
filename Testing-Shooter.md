@@ -98,3 +98,31 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **6.J** - Connect the left motor and repeat steps 4.B- 4.H.  
 **6.K** - Press D1 then press the bottom limit sensor, the arm should stop.  
 **6.I** - Reconnect the right motor and repeat steps 4.B - 4.H.  
+
+### 7) Test Safe Arm Actuation
+- Map  MoveArm to a button that drives it slowly
+- Put the robot up on blocks
+- Unplug motors and remove gears attached
+- Start arm somewhere in the middle-ish
+- Turn on the robot
+
+**7.A** - Disconnect the motors    
+**7.B** - Drive the arm up using button
+**7.C** - Make sure that lights on speed controllers are flashing/solid as expected    
+**7.D** - Check output logs to make sure speeds are being set as expected    
+**7.E** - Move arms to make sure motor speed are being set as expected as arms get out of sync    
+ - If one arm is ahead of another it should slow down so the other can catch up    
+
+**7.F** - Press down limit switches while driving motors to ensure that output stops    
+**7.G** - Reconnect motors and gears on one side    
+**7.H** - Tap button and then release, motor should turn on and quickly turn off    
+**7.I** - Press down limit switches and press button, arms should not move, release button then limits    
+**7.J** - Press down limit switch on the plugged in side and press button, arm should not move, lights should stop on the side you have plugged in, release button then limits   
+**7.K** - Press button and arm should move, release    
+**7.L** - Plug in the other side and attach gear, unplug the other side    
+**7.M** - Repeat F-K for this new side
+**7.N** - Plug in both sides and attach all gears
+**7.O** - Tap button and both arms should move then stop
+**7.P** - Hold button and both arms should move
+**7.Q** - Press and hold one arm so it slowly moves, other should slow down    
+**7.R** - Slowly lower arm into the limit switches, it should stop moving    
