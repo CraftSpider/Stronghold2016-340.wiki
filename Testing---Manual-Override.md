@@ -2,8 +2,8 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 
 ### 1) Drive
 - DriveWithJoysticks should already run automatically
-- Map MOClutchOn to button A1
-- Map MOCltuchOff to button B1
+- Map MO_ClutchOn to button A1
+- Map MO_ClutchOff to button B1
 
 **1.A** - Press Button A1, See that the clutch connects to the winch  
 **1.B** - Press Button B1, See that the clutch is no longer connected to the winch  
@@ -11,13 +11,13 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 **1.D** - If wheels turn and climber does not react, continue with forwards and turning joystick tests
 
 ### 2) Harvester
-- Map MOBallControlIn to button A1
-- Map MOBallControlOut to button B1
-- Map MODriveShooterIn to button X1
-- Map MODriveShooterOut to button Y1
-- Map MOTiltUp to LB1
-- Map MOTiltDown to RB1
-- Map TiltStop to A2
+- Map MO_BallControlIn to button A1
+- Map MO_BallControlOut to button B1
+- Map MO_ShooterIn to button X1
+- Map MO_ShooterOut to button Y1
+- Map MO_ArmUp to LB1
+- Map MO_ArmDown to RB1
+- Map ArmStop to A2
 - Map StopShooter to Start1
 - Map BallControlOff Back1
 
@@ -26,8 +26,8 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 **2.C** - Move the Tilt up and down, make sure that it stops promptly and doesn't drift in addition to the above rules.
 
 ### 3) Climber
-- Map MOClutchOn to A1
-- Map MOClutchOff to B1
+- Map MO_ClutchOn to A1
+- Map MO_ClutchOff to B1
 - Map LatchClose to X1
 - Map LatchRelease to Y1
 
