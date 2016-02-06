@@ -20,7 +20,7 @@
     * Example Initializing log statement in the initialize method of a Command:  
     `logger.info("[Initializing: <ClassName>]");`   
     `logger.info("[Initializing: Climber]");`   
-    * Example Initializing log statement in the method of the Climber Subsystem. Posts what it is doing and some info on the status of the Subsystem:
+    * Example Initializing log statement in the method of the Climber Subsystem. Posts what it is doing and some info on the status of the Subsystem:   
     `logger.fine(<Message and infor about subsystem>);`   
     `logger.fine("Latch Released: " + "ArmLatch=" + armLatch.get());");`    
 3. Use appropriate log level:  
