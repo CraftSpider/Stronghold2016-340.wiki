@@ -5,7 +5,7 @@
 * Subsystem methods  
 * The execute function of a Command when it doesn't repeat  
 
-# When Not to Log 
+## When Not to Log 
 
 * The execute function of a Command when it **constantly** repeats  
 
