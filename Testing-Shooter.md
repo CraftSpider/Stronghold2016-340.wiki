@@ -35,7 +35,8 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **2.I** - Release the joystick,the drive wheels should stop, the intake roller should continue (take note of the LED color on the motor controller).  
 **2.J** - Release A1, the rollers should stop (take note of the LED color on the motor controller).    
 **2.K** - to do later: investigate auto-stop.  
-### 3) Shoot Ball
+### 3) Shoot Ball  
+
 - Map ShooterCommand to button A1  
 - Map Stop-Shooter to the release of A1  
 - Put the robot up on blocks  
@@ -45,3 +46,19 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **3.C** - Plug in shooter motors 1 and 2.  
 **3.D** - Repeat steps 1.C through 1.F with both motors connected.  
 **3.E** - Press button Y1 to see if the motors turn on for 1 second and then stops.  
+
+### 4) Position Shooter Arms
+- Map DriveShooterIn to button A1
+- Map DriveShooterOut to button B1
+- Map DriveShooterStop to button X1
+- Map DischargeBall to button Y1
+- Map PositionArmUp to button C1
+- Map PositonArmDown to button D1
+**1.C** - Briefly press and release button C1 to see if the arm motors are turning in the correct direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
+**1.D** - Press and hold button C1 to see if the motors reach the proper speed then release button C1 to stop (how do we verify the proper speed?).  
+**1.E** - Briefly press and release button D1 to see if the arm motors is turning in the downward direction the gears are operating smoothly, and the motors and gears stop when the button is released.  
+**1.F** - Press and hold button D1 to see if the motor reaches the proper speed then release button D1 to stop (how do we verify the proper speed?).    
+**1.F** - Press the bottom limit sensor, then press button D1, nothing should move.  
+**1.F** - Press D1 then press the bottom limit sensor, the arm should stop.  
+**1.F** - Press the top limit sensor, then press button D1, nothing should move.  
+**1.F** - Press D1 then press the bottom limit sensor, the arm should stop.  
