@@ -16,6 +16,6 @@
 2. Use logger by calling the logger.info(<String msg>) or logger.fine(<String msg>) methods.  
 Example Initializing log statement in the initialize method of a Command:  
 `logger.info("[Initializing: <ClassName>]");`   
-3. Use appropriate log level
+3. Use appropriate log level:
 * Use logger.fine for all subsystem classes.
 * Use logger.info for all command classes. 
