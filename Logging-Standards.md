@@ -1,4 +1,4 @@
-# When to Log
+## When to Log
 
 * Initialization of a Command  
 * Command interruption  
