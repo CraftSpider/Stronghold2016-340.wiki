@@ -11,7 +11,7 @@
 
 # How to Log
 
-Add logger to top of class file like below. Replace <Class> with the class name. 
+Add logger to top of class file like below. Replace <Class> with the class name.   
 `Logger logger = Robot.getLogger(<Class>.class);`  -Use for all generic logging for a 
 -or-
 `Logger logger = Robot.getLogger(<String>);`  - 
