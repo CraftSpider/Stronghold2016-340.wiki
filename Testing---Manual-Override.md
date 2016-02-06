@@ -17,8 +17,9 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 - Map MODriveShooterOut to button Y1
 - Map MOTiltUp to LB1
 - Map MOTiltDown to RB1
-- Map MOStopShooter to Start1
-- Map MOBallControlOff Back1
+- Map TiltStop to A2
+- Map StopShooter to Start1
+- Map BallControlOff Back1
 
 **2.A** - Drive the Ball Control forwards and backwards, make sure to check whether it makes any odd noises or obviously spins at different speeds.  
 **2.B** - Drive the Shooter forwards and backwards, same rules as above.  
@@ -27,14 +28,14 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 ### 3) Climber
 - Map MOClutchOn to A1
 - Map MOClutchOff to B1
-- Map MOLatchClose to X1
-- Map MOLatchRelease to Y1
+- Map LatchClose to X1
+- Map LatchRelease to Y1
 
-**3.A** Check that the clutch is currently disengaged.
-**3.B** Make sure climb arms are in extended position.
-**3.C** Verify current latch is currently open. If not, press Y1 and open latch.
-**3.D** Press X1, then check that latch is closed.
-**3.E** Press Y1, then check that latch is open.
-**3.F** Press A1 and verify that clutch disengages.
-**3.G** Press B1 and verify that clutch engages.
+**3.A** Check that the clutch is currently disengaged.  
+**3.B** Make sure climb arms are in extended position.  
+**3.C** Verify current latch is currently open. If not, press Y1 and open latch.  
+**3.D** Press X1, then check that latch is closed.  
+**3.E** Press Y1, then check that latch is open.  
+**3.F** Press A1 and verify that clutch disengages.  
+**3.G** Press B1 and verify that clutch engages.  
 **3.H** Disengage the clutch.
