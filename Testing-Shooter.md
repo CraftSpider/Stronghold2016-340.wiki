@@ -37,7 +37,7 @@ The robot shooter subsystem runs the mechanism for firing balls, commands consis
 **2.K** - to do later: investigate auto-stop.  
 ### 3) Shoot Ball  
 
-- Map ShooterCommand to button A1  
+- Map Shoot to button A1  
 - Map Stop-Shooter to the release of A1  
 - Put the robot up on blocks  
 - Prerequisite: Test 1 completed  
