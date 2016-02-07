@@ -8,7 +8,7 @@ The robot manual overrides are the simplest commands, consisting almost exclusiv
 **1.A** - Press Button A1, See that the clutch connects to the winch  
 **1.B** - Press Button B1, See that the clutch is no longer connected to the winch  
 **1.C** - If clutch works correctly and is deactivated, try driving backwards  
-**1.D** - If wheels turn and climber does not react, continue with forwards and turning joystick tests
+**1.D** - If wheels turn and climber does not react, try driving forwards and try turning.
 
 ### 2) Harvester
 - Map MO_BallControlIn to button A1
