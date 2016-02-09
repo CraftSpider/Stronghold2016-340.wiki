@@ -1,7 +1,6 @@
 Autonomous will have multiple variations, the with the simplest being primary and then others being labeled sequentially onwards.
 
 ## 1) Primary
-Primary autonomous command group used.
 #### A) Goal
 The robot will be able to break one of the defenses. It will be able to stop past the defense, line up with the goal, and fire. The success rate should be > 90% preferably.
 #### B) Steps
