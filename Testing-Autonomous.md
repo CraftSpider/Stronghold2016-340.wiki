@@ -51,3 +51,22 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 **3.I** - Keep the robot on the blocks  
 **3.J** - Enable the robot and press button Y1  
 **3.K** - The arm should move upwards, the wheels should rotate around two times, the arm should move downwards, and the wheels should rotate around two times  
+
+### 4) Portcullis
+
+- Map button A1 to ArmClear
+- Map button B1 to ArmToPosition( ) (This will be about 10 less than the max position)
+- Map button X1 to DriveForward for two revolutions
+- Map button Y1 to the command group for the portcullis
+
+**4.A** - Make sure the robot is clear of obstructions  
+**4.A** - Enable the robot and press the button A1  
+**4.A** - The arm should move to a position slightly off the ground  
+**4.A** - Enable the robot and press the button B1  
+**4.A** - The arm should have moved to a little less than the max position  
+**4.A** - Move the robot onto blocks so that the wheels aren't touching the ground  
+**4.A** - Enable the robot and press the button X1  
+**4.A** - The wheels should rotate two rotations around  
+**4.A** - Keep the robot on the blocks  
+**4.A** - Enable the robot and press button Y1  
+**4.A** - The arm should move up, the wheels should rotate around two times, the arm should move upwards, and the wheels should rotate around two times  
