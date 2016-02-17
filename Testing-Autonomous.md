@@ -1,4 +1,4 @@
-The robot autonomous runs the robot during the first 15 seconds of the match. It consists primarily of command groups 
+The robot autonomous runs the robot during the first 15 seconds of the match. It consists primarily of command groups. 
 
 ### 1) Low Bar, Rough Terrain, Ramparts, and Moat
 
