@@ -80,14 +80,14 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 - Map button LB1 to the command group for the portcullis
 
 **5.A** - Make sure the robot is clear of obstructions  
-**5.A** - Enable the robot and press the button A1  
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
-**5.A** - 
+**5.B** - Enable the robot and press the button A1  
+**5.C** - The arm should move to a position perpendicular to the ground  
+**5.D** - Enable the robot and press the button B1  
+**5.E** - The arm should have moved to a little above the ground  
+**5.F** - Move the robot onto blocks so that the wheels don't touch the ground  
+**5.G** - Enable the robot and press the button X1  
+**5.H** - The wheels should rotate two rotations around  
+**5.I** - Enable the robot and press the button Y1  
+**5.J** - The wheels should rotate two rotations around (This being backwards)  
+**5.K** - Enable the robot and press the button LB1  
+**5.L** - The arm should move to the perpendicular position, the wheels should rotate around two times, the arm should start to lower while the wheels rotate around two times (backwards), and the wheels should rotate around two times  
