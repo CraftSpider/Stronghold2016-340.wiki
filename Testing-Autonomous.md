@@ -1,6 +1,6 @@
 The robot autonomous runs the robot during the first 15 seconds of the match. It consists primarily of command groups 
 
-### 1) Low Bar
+### 1) Low Bar, Rough Terrain, Ramparts, and Moat
 
 - Map button A1 to ArmClear
 - Map button B1 to DriveDistance for two revolutions
