@@ -27,7 +27,7 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 **2.B** - Enable the robot and press the button A1  
 **2.C** - The arm should have moved to the position desired so it is above the height of the beam  
 **2.D** - Move the robot onto blocks so that the wheels are not on the ground  
-**2.E** - Enable the robot and press button B1
+**2.E** - Enable the robot and press button B1  
 **2.F** - The wheels should rotate two rotations around  
 **2.G** - Keep the robot on the blocks  
 **2.H** - Enable the robot and press button X1  
@@ -41,13 +41,13 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 - Map button Y1 to the command group for the cheval de frise
 
 **3.A** - Make sure the robot is clear of obstructions  
-**3.A** - Enable the robot and press the button A1
-**3.A** - The arm should have moved up to the position desired so it is above the height of the defense  
-**3.A** - Enable the robot and press the button B1  
-**3.A** - The arm should have moved down to the position desired so it is now lower  
-**3.A** - Move the robot onto blocks so that the wheels are not touching the ground  
-**3.A** - Enable the robot and press button X1  
-**3.A** - The wheels should rotate two rotations around  
-**3.A** - Keep the robot on the blocks  
-**3.A** - Enable the robot and press button Y1  
-**3.A** - The arm should move upwards, the wheels should rotate around two times, the arm should move downwards, and the wheels should rotate around two times  
+**3.B** - Enable the robot and press the button A1  
+**3.C** - The arm should have moved up to the position desired so it is above the height of the defense  
+**3.D** - Enable the robot and press the button B1  
+**3.E** - The arm should have moved down to the position desired so it is now lower  
+**3.F** - Move the robot onto blocks so that the wheels are not touching the ground  
+**3.G** - Enable the robot and press button X1  
+**3.H** - The wheels should rotate two rotations around  
+**3.I** - Keep the robot on the blocks  
+**3.J* - Enable the robot and press button Y1  
+**3.K** - The arm should move upwards, the wheels should rotate around two times, the arm should move downwards, and the wheels should rotate around two times  
