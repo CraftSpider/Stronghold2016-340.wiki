@@ -3,7 +3,7 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 ### 1) Low Bar
 
 - Map button A1 to ArmClear
-- Map button B1 to DriveForward for two revolutions
+- Map button B1 to DriveDistance for two revolutions
 - Map button X1 to the command group for the low bar (Later will map command groups for rough terrain, ramparts, and moat to this same button for future tests)
 
 **1.A** - Make sure robot is clear of obstructions  
@@ -20,7 +20,7 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 ### 2) High Beam
 
 - Map button A1 to ArmToPosition( )
-- Map button B1 to DriveForward for two revolutions
+- Map button B1 to DriveDistance for two revolutions
 - Map button X1 to the command group for the beam
 
 **2.A** - Make sure the robot is clear of obstructions  
@@ -37,7 +37,7 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 
 - Map button A1 to ArmToPosition( ) (This one is for raising the arm)
 - Map button B1 to ArmToPosition( ) (This one is for lowering the arm)
-- Map button X1 to DriveForward for two revolutions
+- Map button X1 to DriveDistance for two revolutions
 - Map button Y1 to the command group for the cheval de frise
 
 **3.A** - Make sure the robot is clear of obstructions  
@@ -56,17 +56,38 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 
 - Map button A1 to ArmClear
 - Map button B1 to ArmToPosition( ) (This will be about 10 less than the max position)
-- Map button X1 to DriveForward for two revolutions
+- Map button X1 to DriveDistance for two revolutions
 - Map button Y1 to the command group for the portcullis
 
 **4.A** - Make sure the robot is clear of obstructions  
-**4.A** - Enable the robot and press the button A1  
-**4.A** - The arm should move to a position slightly off the ground  
-**4.A** - Enable the robot and press the button B1  
-**4.A** - The arm should have moved to a little less than the max position  
-**4.A** - Move the robot onto blocks so that the wheels aren't touching the ground  
-**4.A** - Enable the robot and press the button X1  
-**4.A** - The wheels should rotate two rotations around  
-**4.A** - Keep the robot on the blocks  
-**4.A** - Enable the robot and press button Y1  
-**4.A** - The arm should move up, the wheels should rotate around two times, the arm should move upwards, and the wheels should rotate around two times  
+**4.B** - Enable the robot and press the button A1  
+**4.C** - The arm should move to a position slightly off the ground  
+**4.D** - Enable the robot and press the button B1  
+**4.E** - The arm should have moved to a little less than the max position  
+**4.F** - Move the robot onto blocks so that the wheels aren't touching the ground  
+**4.G** - Enable the robot and press the button X1  
+**4.H** - The wheels should rotate two rotations around  
+**4.I** - Keep the robot on the blocks  
+**4.J** - Enable the robot and press button Y1  
+**4.K** - The arm should move up, the wheels should rotate around two times, the arm should move upwards, and the wheels should rotate around two times  
+
+### 5) Drawbridge
+
+- Map button A1 to ArmToPosition( ) (This should be an angle that is perpendicular to the ground)
+- Map button B1 to ArmToPosition( ) (This should be a little off of the ground)
+- Map button X1 to DriveDistance for two revolutions
+- Map button Y1 to DriveDistance for two revolutions (This will be for backwards)
+- Map button LB1 to the command group for the portcullis
+
+**5.A** - Make sure the robot is clear of obstructions  
+**5.A** - Enable the robot and press the button A1  
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
+**5.A** - 
