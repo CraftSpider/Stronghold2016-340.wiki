@@ -29,22 +29,22 @@ The robot drive subsystem runs the robot drive train and chassis, commands consi
 **2.F** - When driving forward when the button is pressed, ensure the wheels spin in the forward direction for one revolution.  
 **2.G** - Repeat previous steps in this section to test for button B1 for backward motion. The lights will become the opposite color from the previous test.  
 
-### 4) Auto-Drive Turn Left  
+### 3) Auto-Drive Turn Left  
 - Map AutoDriveTurnLeft to button X1.  
+
+**3.A** - Put robot on blocks so the wheels don't touch the ground.  
+**3.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
+**3.C** - Unplug the motor, this should disable the drive base.  
+**3.D** - Press the button, the right should turn green and the left should also turn green. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
+**3.E** - Plug in the motors.  
+**3.F** - When turning left pressing the button, ensure the left side is moving faster than the right to turn.  
+
+### 4) Auto-Drive Turn Right  
+- Map AutoDriveTurnRight to button Y1.   
 
 **4.A** - Put robot on blocks so the wheels don't touch the ground.  
 **4.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
 **4.C** - Unplug the motor, this should disable the drive base.  
-**4.D** - Press the button, the right should turn green and the left should also turn green. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
+**4.D** - Press the button, the right should turn red and the left should also turn red. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
 **4.E** - Plug in the motors.  
-**4.F** - When turning left pressing the button, ensure the left side is moving faster than the right to turn.  
-
-### 5) Auto-Drive Turn Right  
-- Map AutoDriveTurnRight to button Y1.   
-
-**5.A** - Put robot on blocks so the wheels don't touch the ground.  
-**5.B** - Ensure that the winch is disengaged or becomes disengaged when the robot is activated.  
-**5.C** - Unplug the motor, this should disable the drive base.  
-**5.D** - Press the button, the right should turn red and the left should also turn red. The lights should be on for 2 seconds. Then, both of the lights should turn orange.  
-**5.E** - Plug in the motors.  
-**5.F** - When turning right pressing the button, ensure the right side is moving faster than the left to turn. 
+**4.F** - When turning right pressing the button, ensure the right side is moving faster than the left to turn. 
