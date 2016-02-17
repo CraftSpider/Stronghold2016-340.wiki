@@ -49,5 +49,5 @@ The robot autonomous runs the robot during the first 15 seconds of the match. It
 **3.G** - Enable the robot and press button X1  
 **3.H** - The wheels should rotate two rotations around  
 **3.I** - Keep the robot on the blocks  
-**3.J* - Enable the robot and press button Y1  
+**3.J** - Enable the robot and press button Y1  
 **3.K** - The arm should move upwards, the wheels should rotate around two times, the arm should move downwards, and the wheels should rotate around two times  
